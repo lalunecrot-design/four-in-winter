@@ -1,0 +1,168 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四人の冬｜年末卓シナリオ選集</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#222b2b;background:#f7f4ec;font:15px/1.8 "Yu Gothic Medium","Hiragino Sans","Noto Sans CJK JP",sans-serif;overflow-wrap:anywhere;line-break:strict}main,header,footer{max-width:1110px;margin:auto;padding:0 28px}header{padding-top:34px}.top,nav,.info,.tops{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.top{border-block:1px solid #26413e;padding:6px 0;justify-content:space-between;font-size:12px;letter-spacing:.12em;color:#26413e}h1,h2,.glyph,.quote{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}h1{font-size:clamp(44px,8vw,88px);letter-spacing:.11em;margin:24px 0 10px;line-height:1.25;color:#183e37}h1 small{display:inline-block;font:600 15px/1.6 sans-serif;letter-spacing:.18em}p{margin:.6em 0}nav{margin:20px auto 10px}button{font:inherit;cursor:pointer;border:1px solid #9ca9a5;background:transparent;border-radius:40px;color:#24423b;font-size:14px;min-height:40px;padding:6px 15px}button:hover{border-color:currentColor}button:focus-visible{outline:3px solid #cf6618}button[aria-pressed=true]{background:#183e37;color:white}#pick{margin-left:auto}#result{font-size:13px;margin-bottom:22px;color:#465c52;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}.item{min-width:0;background:#fffef9;display:flex;flex-direction:column;border:1px solid #dbd7cc;border-radius:5px;overflow:hidden}.item[hidden]{display:none}.band{background:var(--c);color:var(--p);padding:17px 24px 22px;min-height:151px;position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;gap:19px}.glyph{position:absolute;font-size:152px;line-height:1;right:-12px;bottom:4px;opacity:.115;z-index:-1;transform:rotate(-11deg)}.tops{font-size:12px;letter-spacing:.12em;font-weight:bold}.tops i{font-size:16px;font-family:Georgia,serif}.tops button{margin-left:auto;color:inherit;border-color:currentColor;font-size:12px;min-height:36px}.tops button[aria-pressed=true]{background:var(--p);color:var(--c)}
+h2{font-size:clamp(22px,2.05vw,28px);margin:0;line-height:1.45;color:white;letter-spacing:.025em}section{padding:16px 24px 20px;display:flex;flex-direction:column;flex:1}.info{color:var(--c);font-weight:bold;font-size:13px;gap:5px 13px}.quote{font-weight:bold;line-height:1.6;color:var(--c);font-size:18px;margin:14px 0 6px}.tags{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0 14px}.tags span{font-size:12px;font-weight:600;padding:2px 9px;color:var(--c);background:var(--p);border-radius:3px}.spec{font-size:13px;margin-top:auto;padding-top:12px;border-top:1px solid #c9ccc4}.spec b{color:var(--c);margin-right:10px}.spec p{margin:2px 0}.alert{color:#634939}footer{margin-top:30px;margin-bottom:36px;font-size:13px;color:#495953}#blank{padding:2em 0}noscript{display:block;margin:16px 0}
+@media(max-width:810px){.grid{grid-template-columns:1fr}main,header,footer{padding-inline:15px}.band{min-height:135px}section,.band{padding-inline:18px}h1 small{display:block;margin-top:10px}#pick{margin-left:0}nav{gap:6px}nav button{padding:5px 12px}}
+@page{size:A4;margin:12mm}@media print{body{background:white;font-size:10pt}.grid{display:block}header,main,footer{padding:0}nav,button,#result,#blank{display:none!important}h1{font-size:25pt;margin:6px 0}h1 small{display:inline}header{font-size:9pt;margin-bottom:12px}.item,.item[hidden]{display:block;break-inside:avoid;margin:0 0 5mm}.item:nth-child(even):not(:last-child){break-after:page}.band{min-height:0;gap:3px;padding:6px 14px;background:white;border-bottom:1px solid;color:var(--c)}h2{font-size:17pt;color:var(--c)}section{padding:8px 15px}.quote{margin:3px 0}.tags{margin:5px 0}.spec{padding-top:4px}footer{font-size:9pt;margin:5mm 0}.glyph{display:none}}
+
+a{color:#205748;text-underline-offset:4px}a.action,.action{display:inline-flex;align-items:center;justify-content:center;padding:9px 18px;border-radius:24px;font-size:14px;background:#183e37;color:#fff;text-decoration:none;min-height:44px;line-height:1.5}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;font-size:14px}
+.links a:not(.action){padding-block:7px}
+#survey,#answers{margin-top:40px;border-top:2px solid #183e37;padding:26px 0 0;scroll-margin-top:8px}
+#survey h2,#answers h2{color:#183e37;font-size:clamp(25px,4vw,34px)}
+.kicker{font: bold 12px Georgia,serif;letter-spacing:.18em;color:#8f3230;margin:0 0 8px}
+#survey p,#answers p{max-width:50em}
+.options{display:flex;flex-wrap:wrap;gap:7px}fieldset{margin:20px 0;padding:0;border:none;min-width:0}legend,.formlabel{display:block;font-weight:700;font-size:16px;margin-bottom:9px;padding:0;color:#183e37}
+.options button{min-height:42px;padding:6px 13px;background:#fffef9;border:1px solid #c3c9be}
+.options button[aria-pressed=true]{background:#276658;color:white;border-color:#276658}
+#request button[aria-pressed=true]{background:#843A55;border-color:#843A55}#avoid button[aria-pressed=true]{background:#374258;border-color:#374258}
+.options button[aria-pressed=true]::before{content:"✓ "}
+textarea{font:inherit;background:#fffef9;color:inherit;border:1px solid #9ca9a5;border-radius:7px;resize:vertical;display:block;width:100%;padding:12px;font-size:16px}
+#preview{white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;background:#fffef9;border-left:4px solid #276658;padding:14px 18px;color:#203d33;font-size:14px;line-height:1.95}
+.minor{font-size:13px;color:#465c52}.warn{font-size:14px;color:#73462b}.action[aria-disabled=true],button:disabled{opacity:.55;cursor:default}
+#publicList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}
+.response{border-radius:6px;border:1px solid #d6d5c7;background:#fffef9;padding:16px;white-space:pre-wrap;font-size:14px;overflow-wrap:anywhere}
+#together{color:#843A55;font-weight:700}#answers .links{margin-bottom:10px}
+#copyStatus{min-height:24px}#listStatus{font-size:14px}#catalogue{scroll-margin-top:15px}
+@media(max-width:560px){.options button{font-size:13px;padding:6px 11px}.links{gap:6px 14px}#survey,#answers{margin-top:26px}}
+@media print{#survey,#answers,.links{display:none!important}}
+</style>
+<header><div class="top"><b>AI-KP　/　WINTER 2026</b><span>継続卓　✳　全八篇</span></div>
+<h1>四人の冬<small>年末卓シナリオ選集</small></h1>
+<p><b>炎 烬霄と宇都木 綴路。北ノ園 夏樹と南 真冬。</b><br>見慣れたひとりと、初めて会うふたり。どんな夜を過ごそうか。</p>
+<p>クトゥルフ神話TRPG 第6版　／　現代日本　／　継続2PL＋専用NPC2人　／　完テキ二晩</p>
+<div class="links" id="jump" hidden style="display:none"><a class="action" href="#survey">好みを選ぶ ↓</a><a href="#answers">みんなの回答</a></div><nav hidden id="bar" style="display:none" aria-label="作品を絞り込む"></nav><p id="result" aria-live="polite"></p></header>
+<main id="catalogue"><div class="grid"><article class="item" style="--c:#276658;--p:#DEF0DD" data-f="穏やか 余韻" data-num="01"><div class="band"><span aria-hidden="true" class="glyph">写</span><div class="tops"><i>№ 01</i>　日常怪異<button hidden class="heart" aria-label="01 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>歳末記念写真館（仮題）</h2></div>
+<section><div class="info"><span>箱庭シティ</span><span>6〜8時間</span><span>ロスト 極低</span></div>
+<div class="quote">一枚の写真に、誰を入れよう。</div><p>歳末の六角通り。端まで歩いても終わらない集合写真の前に「同じ人を三度見つけたら、風船をひとつ」。今年の一枚を撮る広場では、二人の先生が一人ぶんだけ場所を空けて待っている。</p><p>写真に残してほしい人も、顔が出ると困る人もいる。じんに届く内緒の相談と、つつに託される店じまいの口上。四人なら、どんな記念を残す？</p><div class="tags"><span>屋台で寄り道</span><span>相手に選ぶ色</span><span>身内への気遣い</span><span>撮る側と写る側</span></div>
+<div class="spec"><p><b>推奨</b>目星・聞き耳</p><p><b>戦闘</b>基本なし　 <b>後遺症</b>なし想定</p><p class="alert"><b>注意</b>撮影・掲載をめぐる意見の違い、空間の異常。</p></div></section></article><article class="item" style="--c:#8F3230;--p:#F9E4CA" data-f="仕事 怖い" data-num="02"><div class="band"><span aria-hidden="true" class="glyph">噺</span><div class="tops"><i>№ 02</i>　和風ホラー<button hidden class="heart" aria-label="02 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>喝采は、誰のために。</h2></div>
+<section><div class="info"><span>半クローズド</span><span>7〜8時間</span><span>ロスト 低〜中</span></div>
+<div class="quote">まだ、ひと言も喋っていない。客席が沸いた。</div><p>取り壊しを控えた演芸場、最後の興行。差出人のない祝儀が届き、下見の客が次々に倒れる。空いた席に座布団を敷き直す興行主。開演まで、あと三時間。</p><p>仕事場に立つつつと、客席からその仕事を見ることのできるじん。二人の先生にも、どうしても今日の舞台を見届けたいわけがある。あなたなら、どこから見届ける？</p><div class="tags"><span>噺家の本気</span><span>身内の名前</span><span>楽屋と客席</span><span>晴れ舞台を見守る</span></div>
+<div class="spec"><p><b>推奨</b>聞き耳・目星・交渉系</p><p><b>戦闘</b>回避可能　 <b>後遺症</b>可能性あり</p><p class="alert"><b>注意</b>呼吸や発声の異常、家族の死、観客の危機。職業に響き得る後遺症。落語の実演不要。</p></div></section></article><article class="item" style="--c:#BD4828;--p:#FFEBC5" data-f="穏やか 笑い" data-num="03"><div class="band"><span aria-hidden="true" class="glyph">蟹</span><div class="tops"><i>№ 03</i>　珍事件<button hidden class="heart" aria-label="03 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>極道、教師、噺家、あと蟹。</h2></div>
+<section><div class="info"><span>旅館と雪道の半クローズド</span><span>5〜7時間</span><span>ロスト 極低</span></div>
+<div class="quote">午後六時三分、夕食が階段を下り始めた。</div><p>雪見の露天風呂、冬の味覚を丸ごと一杯。湯上がりを待っていたのは空の大皿と、畳に両手をついた仲居さん。隣室の先生二人も浴衣のまま顔を出す。廊下の先で、赤いものが器用に引き戸を開けた。</p><p>両手がふさがったときに限って、帯が緩むし眼鏡は曇る。いつもならさっと手を貸すあの人が、今日は助けてもらう番かもしれない。</p><div class="tags"><span>温泉浴衣</span><span>世話焼きの逆転</span><span>大人の全力疾走</span><span>湯上がりの隙</span></div>
+<div class="spec"><p><b>推奨</b>目星・聞き耳</p><p><b>戦闘</b>基本なし　 <b>後遺症</b>なし想定</p><p class="alert"><b>注意</b>動く食材、甲殻類の調理、軽い怪我、入浴前後の描写。</p></div></section></article><article class="item" style="--c:#293B5F;--p:#DAE3F3" data-f="仕事 怖い" data-num="04"><div class="band"><span aria-hidden="true" class="glyph">欠</span><div class="tops"><i>№ 04</i>　学校ホラー<button hidden class="heart" aria-label="04 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>四人目の欠席者</h2></div>
+<section><div class="info"><span>学校クローズド</span><span>7〜8時間</span><span>ロスト 中</span></div>
+<div class="quote">机を引く音が、ひとつずつ、こちらへ近づいてくる。</div><p>冬休み、夜の高校。地域寄席の撤収中、じんとつつは戸締まりをする教師二人と居合わせる。「これより、臨時のホームルームを行います」今日、登校した生徒は一人もいないはずだ。</p><p>生徒に向ける先生の声と、その声が届かない場所で同僚にだけ見せる顔。初対面の大人二人だからこそ、聞いてもらえることもある。</p><div class="tags"><span>先生の仕事顔</span><span>同僚の前の素</span><span>夜の校内放送</span><span>大人の責任</span></div>
+<div class="spec"><p><b>推奨</b>聞き耳・目星</p><p><b>戦闘</b>回避可能　 <b>後遺症</b>可能性あり</p><p class="alert"><b>注意</b>未成年の危機、失踪、閉所、救助をめぐる倫理的選択。過去作の続編にはあたりません。</p></div></section></article><article class="item" style="--c:#623B6B;--p:#F3DDEE" data-f="笑い 駆け引き" data-num="05"><div class="band"><span aria-hidden="true" class="glyph">宴</span><div class="tops"><i>№ 05</i>　ブラックコメディ<button hidden class="heart" aria-label="05 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>お客様の中に、人間の方はいらっしゃいませんか？</h2></div>
+<section><div class="info"><span>特殊クローズド</span><span>6〜8時間</span><span>ロスト 低〜中</span></div>
+<div class="quote">「失礼ですが、皆様はどういったご関係で？」</div><p>会員制レストランの特別招待日。相席は勤め先が同じだという二人の先生。前菜が下がったところで、人間が紛れ込んだと館内放送が入る。顔のない紳士がこちらを見ている。</p><p>さっき出会ったばかりの四人で、即興の身の上話をひとつ。いつもの相手の何気ない振る舞いを、他人にどう説明する？　口八丁のほか、観察を生かす道も。</p><div class="tags"><span>関係偽装</span><span>無言の口裏合わせ</span><span>無自覚な世話焼き</span><span>他人から見た二人</span></div>
+<div class="spec"><p><b>推奨</b>言いくるめ・目星・聞き耳</p><p><b>戦闘</b>非推奨　 <b>後遺症</b>可能性あり</p><p class="alert"><b>注意</b>異形、捕食を思わせる表現、脅迫、記憶への干渉、長期離脱の可能性。対人戦不要。</p></div></section></article><article class="item" style="--c:#31577B;--p:#DDF2F4" data-f="穏やか 余韻" data-num="06"><div class="band"><span aria-hidden="true" class="glyph">雪</span><div class="tops"><i>№ 06</i>　雪国奇譚<button hidden class="heart" aria-label="06 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>雪解けを待つには、少し遠い</h2></div>
+<section><div class="info"><span>駅と駅前の箱庭</span><span>6〜8時間</span><span>ロスト 低</span></div>
+<div class="quote">「お連れ様のものだって、どうしてわかったんですか？」</div><p>雪で列車が止まった午後。手袋、文庫本、使いかけの回数券。駅の忘れ物台帳には、持ち主と一緒にいた人のことばかり、やけに詳しく書いてある。向かいの二人連れも、同じページで手を止めた。</p><p>あの人がいつも座る席。話が途中になったときの待ち方。本人が席を外した隙に、さっき知り合った人にどこまで話す？　いつもと違う二人で歩ける雪の午後。</p><div class="tags"><span>相方不在の相方語り</span><span>無意識の癖</span><span>組み替え散策</span><span>待つ側の気持ち</span></div>
+<div class="spec"><p><b>推奨</b>聞き耳・目星</p><p><b>戦闘</b>なし想定　 <b>後遺症</b>選択次第</p><p class="alert"><b>注意</b>記憶の揺らぎ、喪失、見送り。過去の告白や恋愛関係の指定はありません。</p></div></section></article><article class="item" style="--c:#374831;--p:#EAE9C8" data-f="駆け引き 仕事 怖い" data-num="07"><div class="band"><span aria-hidden="true" class="glyph">疑</span><div class="tops"><i>№ 07</i>　サスペンス<button hidden class="heart" aria-label="07 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>善良なる市民の皆様へ</h2></div>
+<section><div class="info"><span>犯罪シティ</span><span>7〜8時間</span><span>ロスト 中</span></div>
+<div class="quote">着信画面には、こう表示されていた。「警察です」</div><p>年の瀬の繁華街。福引の鐘が聞こえる路地に、倒れた男、散らばる一万円札、持ち主のわからない鞄。男の傍らでは、二人の教師が手当てを続けている。事情を聞くより先に、男の携帯が鳴った。</p><p>じんの身内に迫る危機。騒ぎ出した人だかりを前に、つつに差し出されるマイク。目撃した二人の先生にはそれぞれの言い分がある。名前を出すか、誰を頼るか。いつもの相手の修羅場での顔が見える。</p><div class="tags"><span>極道の顔</span><span>舎弟への情</span><span>群衆と話術</span><span>初対面の腹の探り合い</span></div>
+<div class="spec"><p><b>推奨</b>目星・聞き耳・交渉系</p><p><b>戦闘</b>可能性あり　 <b>後遺症</b>可能性あり</p><p class="alert"><b>注意</b>暴力、流血、警察の介入、濡れ衣、身内の危機、社会的な不利益。通報や救護は自由。</p></div></section></article><article class="item" style="--c:#843A55;--p:#F7DFDC" data-f="余韻 駆け引き" data-num="08"><div class="band"><span aria-hidden="true" class="glyph">花</span><div class="tops"><i>№ 08</i>　年越し群像劇<button hidden class="heart" aria-label="08 を候補に入れる" aria-pressed="false">♡ 候補に入れる</button></div><h2>午前零時、あなたに花束を</h2></div>
+<section><div class="info"><span>時間制限シティ</span><span>7〜8時間</span><span>ロスト 低〜中</span></div>
+<div class="quote">年が明ける前に、どうか。</div><p>大晦日、午後八時。見知らぬ人から高い報酬と引き換えに、歩いて行ける相手へ花束を届けてほしいと頼まれる。指定された時計台の下には、包み紙の折り目までそっくりな花束を抱えた二人の教師がいた。</p><p>「お連れさん、どんな人？」。名前でも肩書でも足りないときに、何を話そう。初対面の四人が誰に何を託すか決めるまでの、今年最後の四時間。</p><div class="tags"><span>他人に紹介する相方</span><span>言いそびれた言葉</span><span>別行動と再会</span><span>四人の年越し</span></div>
+<div class="spec"><p><b>推奨</b>目星・聞き耳・交渉系</p><p><b>戦闘</b>回避可能　 <b>後遺症</b>PCには原則なし</p><p class="alert"><b>注意</b>家族との別れ、事故死、記憶の喪失、死生観。作中の時間制限あり。相談中は時計が止まります。</p></div></section></article></div><p id="blank" hidden>まだ候補がありません。「すべて」から気になる作品の♡を押してね。</p><div id="surveyTools" hidden>
+<div class="links"><a href="#survey" class="action">アンケートへ進む ↓</a><a href="#bar">作品を選び直す</a></div>
+<div id="survey">
+<p class="kicker">01　/　YOUR WINTER</p><h2>四人で、どんな夜を遊びたい？</h2>
+<p>複数選択OK。気になる作品は上の♡で選んだ順に入ります。作品をまだ決めていなくても、要素だけで答えられます。</p>
+<fieldset><legend>好きな要素</legend><div class="options" id="like"></div></fieldset>
+<fieldset><legend>今回、ぜひ入れてほしい場面</legend><div class="options" id="request"></div></fieldset>
+<fieldset><legend>今回は避けたい要素</legend><div class="options" id="avoid"></div></fieldset>
+<label for="memo" class="formlabel">ほかにも見たい場面や、こだわりがあれば（任意・100字）</label>
+<textarea maxlength="100" rows="2" id="memo" placeholder="例　じんと北先生だけで買い出しに行ってほしい！"></textarea>
+<p class="minor">選択中の内容はこのタブを閉じるか更新すると消えます。公開したくないことは入力せず、個別にKPへ伝えてください。</p>
+<h3>回答プレビュー</h3><div id="preview"></div>
+<p class="warn">公開する場合は、次の画面でGitHubにログインして「Create」または「Submit new issue」を押してください。GitHubのアカウント名と、避けたい要素・ひとことを含む回答全体が誰でも見られるようになります。投稿前に内容を確認してね。</p>
+<div class="links"><a id="post" class="action" rel="noopener noreferrer" target="_blank" aria-disabled="true">GitHubで公開内容を確認 ↗</a><button id="copy">回答をコピー</button><a href="#bar">♡を選び直す</a></div>
+<div id="copyStatus" class="minor" role="status"></div>
+<p class="minor">ログイン不要で答えるなら「回答をコピー」してDiscordなどでKPへ。コピーだけでは公開されません。</p>
+</div>
+<div id="answers"><p class="kicker">02　/　SHARED PICKS</p><h2>みんなの回答</h2>
+<div class="links"><button id="refresh">回答を読み直す</button><a href="https://github.com/lalunecrot-design/four-in-winter/issues" target="_blank" rel="noopener noreferrer">GitHubで見る ↗</a></div>
+<p class="minor">各アカウントの最新の公開回答を表示。修正はGitHubで投稿を編集するか、もう一度回答してください。ページから外すには該当する投稿を閉じてください。閉じた投稿もGitHub上には残ります。</p>
+<p id="listStatus" role="status"></p><p id="together"></p><div id="publicList"></div>
+<div class="links"><a href="#bar">↑ 作品一覧へ</a><a href="#survey">アンケートに戻る</a></div></div></div></main>
+<footer><b>遊ぶ前に</b>　8篇はそれぞれ独立した企画です。時間・リスクはプロット時点の目安。実演や特定の関係への進展、過去の開示は不要です。選択や別行動によって、出会う場面は変わります。<br>全作に神話的事象の独自解釈を含みます。<br>プレイヤー向け紹介用　／　ネタバレなし　／　非売品</footer>
+<script>
+const bar=document.querySelector('#bar'),items=[...document.querySelectorAll('.item')],result=document.querySelector('#result'),blank=document.querySelector('#blank');
+let mode='すべて';const picks=new Set();
+function update(){
+ let visible=0;
+ for(const el of items){
+ const n=el.dataset.num,yes=picks.has(n),btn=el.querySelector('.heart');
+ el.hidden=!(mode==='すべて'||(mode==='♥ 候補だけ'?yes:el.dataset.f.split(' ').includes(mode)));
+ if(!el.hidden) visible++;
+ btn.setAttribute('aria-pressed',String(yes));btn.textContent=yes?'♥ 候補入り':'♡ 候補に入れる';btn.setAttribute('aria-label',n+(yes?' を候補から外す':' を候補に入れる'))}
+ for(const b of bar.children)b.setAttribute('aria-pressed',String(b.textContent===mode));
+ result.textContent=visible+' 篇を表示　／　'+(picks.size?'候補　'+[...picks].join('・')+'　（選んだ順）':'気になる作品に♡をつけてね。')+'　選択は開いている間だけ有効です。';blank.hidden=!!visible;syncForm()}
+for(const name of ['すべて','穏やか','笑い','仕事','怖い','駆け引き','余韻','♥ 候補だけ']){
+ const btn=document.createElement('button');btn.textContent=name;if(name.startsWith('♥'))btn.id='pick';btn.onclick=()=>{mode=name;update()};bar.append(btn)}
+for(const el of items){const b=el.querySelector('.heart'),n=el.dataset.num;b.hidden=false;b.onclick=()=>{if(picks.has(n))picks.delete(n);else picks.add(n);update()}}
+const repo='lalunecrot-design/four-in-winter',title='【四人の冬】アンケート回答';
+const $=id=>document.getElementById(id);
+const labels=['候補','好き','今回ぜひ','避けたい','ひとこと'];
+const sets=[
+ ['like','仕事中の顔／普段とのギャップ／身内への情／世話焼きと甘え／無防備な素顔／二人だけの空気／相手の無意識の癖／初対面の駆け引き／違う組み合わせで行動／日常の寄り道／ドタバタ／謎解き／不穏なホラー／しっとりした余韻'],
+ ['request','じんの極道としての顔／つつの高座と楽屋／先生たちの仕事姿／じんとつつの二人きり／キタミナの何気ない会話／じんと北先生／じんと南先生／つつと北先生／つつと南先生／本人がいないところで相手の話／世話する側の逆転／四人で口裏合わせ／ピンチからの救出／別行動からの再会／四人で食事／年越し'],
+ ['avoid','ロスト／長く残る後遺症／記憶への干渉／怪我や流血／身内の危機／未成年の危機／強いホラー／対立／厳しい時間制限／長い別行動／戦闘／強い感情誘導']
+].map(([id,txt])=>({id,options:txt.split('／'),selected:new Set()}));
+const no='（未選択）',names=items.map(el=>el.dataset.num+' '+el.querySelector('h2').textContent);
+const lines=vals=>vals.map((v,i)=>labels[i]+'：'+v).join('\n');
+function syncForm(){
+ const memo=$('memo').value.replace(/[\r\n\u2028\u2029]+/g,' ').trim();
+ const vals=[[...picks].join('・')||no,...sets.map(f=>[...f.selected].join('／')||no),memo||'（なし）'];
+ const on=!!(picks.size||sets.some(f=>f.selected.size)||memo);
+ $('preview').textContent=lines(vals);
+ $('copy').disabled=!on;$('copyStatus').textContent='';
+ $('post').setAttribute('aria-disabled',String(!on));
+ if(!on){$('post').removeAttribute('href');return}
+ const url=new URL('https://github.com/'+repo+'/issues/new');
+ url.searchParams.set('title',title);
+ url.searchParams.set('body',lines(vals).replaceAll('\n','  \n'));
+ $('post').href=url.href;
+}
+for(const f of sets)for(const value of f.options){
+ const btn=document.createElement('button');btn.textContent=value;btn.setAttribute('aria-pressed','false');
+ btn.onclick=()=>{if(f.selected.has(value))f.selected.delete(value);else f.selected.add(value);btn.setAttribute('aria-pressed',String(f.selected.has(value)));syncForm()};
+ $(f.id).append(btn)
+}
+$('memo').oninput=syncForm;
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(title+'\n'+$('preview').textContent);$('copyStatus').textContent='コピーしたよ！ そのままDiscordに貼れます。'}
+ catch{const range=document.createRange();range.selectNodeContents($('preview'));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);$('copyStatus').textContent='プレビューを選択しました。選択部分をコピーしてください。'}
+};
+function readAnswer(issue){
+ if(issue.pull_request||issue.title!==title||!issue.user||typeof issue.body!=='string'||issue.body.length>1800||!Number.isSafeInteger(issue.number))return null;
+ const rows=issue.body.trim().split(/\r?\n/).map(r=>r.trim()).filter(Boolean);
+ if(rows.length!==5||!rows.every((r,i)=>r.startsWith(labels[i]+'：')))return null;
+ const vals=rows.map((r,i)=>r.slice(labels[i].length+1).trim());
+ const cols=vals.slice(0,4).map((v,i)=>v===no?[]:v.split(i?'／':'・'));
+ if(vals[4].length>100||cols.some((v,i)=>new Set(v).size!==v.length||v.some(x=>i?!sets[i-1].options.includes(x):!items.some(el=>el.dataset.num===x))))return null;
+ return {user:issue.user.login,number:issue.number,cols,vals};
+}
+async function loadAnswers(){
+ if($('refresh').disabled)return;
+ $('refresh').disabled=true;$('listStatus').textContent='公開回答を確認中…';
+ const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),12000);
+ try{
+  const res=await fetch('https://api.github.com/repos/'+repo+'/issues?state=open&per_page=100&sort=created&direction=desc',{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:ctl.signal});
+  if(!res.ok)throw Error('load');
+  const answers=new Map();
+  for(const issue of await res.json()){const a=readAnswer(issue);if(a&&!answers.has(a.user))answers.set(a.user,a)}
+  const all=[...answers.values()];$('publicList').replaceChildren();$('together').textContent='';
+  for(const a of all){
+   const card=document.createElement('div'),link=document.createElement('a'),body=document.createElement('div');
+   card.className='response';link.href='https://github.com/'+repo+'/issues/'+a.number;link.textContent='@'+a.user+' ↗';link.target='_blank';link.rel='noopener noreferrer';
+   body.textContent=lines(a.vals);card.append(link,body);$('publicList').append(card);
+  }
+  if(all.length>1){
+   const common=i=>all[0].cols[i].filter(v=>all.every(a=>a.cols[i].includes(v)));
+   const shared=[common(0).map(v=>names[Number(v)-1]).join('、'),common(1).join('・'),common(2).join('・')];
+   $('together').textContent=shared.map((x,i)=>x?'共通の'+['候補','好み','リクエスト'][i]+'　'+x:'').filter(Boolean).join('　／　');
+  }
+  $('listStatus').textContent=all.length?all.length+'人の回答':'まだ公開回答はありません。投稿後は少し待って「回答を読み直す」を押してね。';
+ }catch{$('listStatus').textContent='回答を取得できませんでした。時間を置くか、上の「GitHubで見る」から確認できます。'}
+ finally{clearTimeout(timer);$('refresh').disabled=false}
+}
+$('refresh').onclick=loadAnswers;
+bar.hidden=false;bar.style.display='flex';$('jump').hidden=false;$('jump').style.display='flex';$('surveyTools').hidden=false;update();
+if(location.protocol==='https:')loadAnswers();else $('listStatus').textContent='公開回答を見るには「回答を読み直す」を押してね。';
+</script></html>
